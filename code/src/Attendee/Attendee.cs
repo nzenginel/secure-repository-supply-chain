@@ -15,10 +15,7 @@ namespace Attendees
         
         public bool AddAttendee(string added)
         {
-            if (added == "exists") {
-                  return true;
-            }
-            return false;
+            return (added == "exists");
         }      
     }
 }
