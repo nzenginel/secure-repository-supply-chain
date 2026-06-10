@@ -16,7 +16,7 @@ namespace Attendees
         public bool AddAttendee(string added)
         {
            if(String.IsNullOrEmpty(added))
-             return "false";
+             return false;
            else
             return (added == "exists");
         }      
